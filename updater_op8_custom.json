@@ -1,13 +1,13 @@
 {
   "kernel": {
     "name": "blu_spark OP8/Pro/T custom",
-    "version": "v20261110",
-    "link": "https://github.com/engstk/op8/releases/download/v20261110/blu_spark_op8x-custom-v20261110-3e5fdd8.zip",
-    "changelog_url": "https://github.com/engstk/op8/releases/download/v20261110/changelog.txt",
-    "date": "2026-11-10",
-    "sha1": "3ffa24427fe4f4b646134f8345c89aca1c78e573"
+    "version": "v20261206",
+    "link": "https://github.com/engstk/op8/releases/download/v20261206/blu_spark_op8x-custom-v20261206-5edbb00.zip",
+    "changelog_url": "https://github.com/engstk/op8/releases/download/v20261206/changelog.txt",
+    "date": "2026-12-06",
+    "sha1": "11c0d5313713839a5dbe16d4cd52ddc93002e372"
   },
   "support": {
-    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261010-op8-pro-t-a17-custom.4118517/"
+    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261206-op8-pro-t-a17-custom.4118517/"
   }
 }
