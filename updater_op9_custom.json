@@ -1,13 +1,13 @@
 {
   "kernel": {
     "name": "blu_spark OP9/Pro Custom",
-    "version": "v20261110",
-    "link": "https://github.com/engstk/op9/releases/download/v20261110/blu_spark_op9x-custom-v20261110-2a97f7d.zip",
-    "changelog_url": "https://github.com/engstk/op9/releases/download/v20261110/changelog.txt",
-    "date": "2026-11-10",
-    "sha1": "030796d027cd1a0b9865fc7d19b898ff30d68a04"
+    "version": "v20261206",
+    "link": "https://github.com/engstk/op9/releases/download/v20261206/blu_spark_op9x-custom-v20261206-f694889.zip",
+    "changelog_url": "https://github.com/engstk/op9/releases/download/v20261206/changelog.txt",
+    "date": "2026-12-06",
+    "sha1": "e3b13912dbac44a3b6ad92bcf3df55f19159568a"
   },
   "support": {
-    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261110-op9-pro-a17-custom.4286037/"
+    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261206-op9-pro-a17-custom.4286037/"
   }
 }
