@@ -1,13 +1,13 @@
 {
   "kernel": {
     "name": "blu_spark kernel for Pixel 6a+/7/8/9/fold/tab series",
-    "version": "v20261205",
-    "link": "https://github.com/engstk/gs/releases/download/v20261205/blu_spark_gs-v20261205-207726a.zip",
-    "changelog_url": "https://github.com/engstk/gs/releases/download/v20261205/changelog.txt",
-    "date": "2026-12-05",
-    "sha1": "2b972ac4c582189adaa7dd70e70e7f5775e2060b"
+    "version": "v20261215",
+    "link": "https://github.com/engstk/gs/releases/download/v20261215/blu_spark_gs-v20261215-3c61730.zip",
+    "changelog_url": "https://github.com/engstk/gs/releases/download/v20261215/changelog.txt",
+    "date": "2026-12-15",
+    "sha1": "1a9595ae032a8178b2d1f483a2ae1e5de921875e"
   },
   "support": {
-    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261205-pixel-6a-7-8-9-fold-tab-series-a17-dec-2026.4636541"
+    "link": "https://xdaforums.com/t/kernel-blu_spark-v20261215-pixel-6a-7-8-9-fold-tab-series-a17-dec-2026.4636541"
   }
 }
